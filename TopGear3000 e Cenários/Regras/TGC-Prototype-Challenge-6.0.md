@@ -6,7 +6,7 @@
 
 ## **1. CRONOGRAMA** ##
 
-1.1 - A fase de grupos começará em XX/XX/2026 e terá prazo previsto até às 23h59 do dia XX/XX/2026.
+1.1 - A fase de grupos começará em 07/12/2026 e terá prazo previsto até às 23h59 do dia 29/12/2026.
 
 1.2 - O prazo para realização das Oitavas será até às 23h59 do dia XX/XX/2026.
 
