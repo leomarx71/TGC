@@ -22,16 +22,17 @@
 
 | Ordem | Nome do Campeonato            | Vaga CC                        | Posição/Mundial |
 |-------|------------------------------|--------------------------------|-----------------|
-| 01° C | Torneio de Verão             | Rafael Diablo                  | 1º / N/A        |
-| 02° C | La Liga XIV - Ouro           | Lenno Coelho                   | 1º / N/A        |
-| 03° C | Torneio de Outono            | Camus Kshrc                    | 2º / N/A        |
-| 04º C | Copa TGC                     | Sr. Filho                      | 2º / N/A        |
-| 05º C | Torneio de Inverno           | Carlos CRX ou The Mister       | 4º / 8º         |
-| 06º C | TGC 17                       | Rob Jax (Desist. Chita Mx)     | N/A / 3º        |
-| 07º C | La Liga XV - Ouro            | RonalDan                       | 3º / N/A        |
-| 08º C | Snesecidade                  | Allan Live                     | 2º / N/A        |
-| 09º C | Torneio de Primavera         | Frank Piero ou Carlos CRX      | ~4º / N/A       |
-| 10º C | American LeMans Series       | Jhonny                         | 1º / N/A        |
+| 01° C | T. de Verão - Dakar Series | Allan Live | 3º | N/A |
+| 02° C | La Liga XIV - Ouro | Robson Meireles | 1º | N/A |
+| 03° C | T. de Outono - Akropolis | Carlos Rubens | 3º | N/A |
+| 04º C | Copa TGC | Jurandir Filho | 2º | N/A |
+| 05º C | TGC 17 | Aléxis Sánchez | 1º | N/A |
+| 06º C | T. de Inverno - Arctic Rally | FrankGear | 2º | N/A |
+| 07º C | La Liga XV - Ouro | Lenn Miner | 3º | N/A |
+| 08º C | Snesecidade | Rafael Lopes | 1º | N/A |
+| 09º C | T. de Primav. - Targa Florio | Roberto Vazquez | N/A | 4º |
+| 10º C | American LeMans Series | RonalDan | 1º | N/A |
+
 ---
 
 ## 2. ORGANIZAÇÃO
