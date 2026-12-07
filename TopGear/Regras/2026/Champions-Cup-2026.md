@@ -151,9 +151,9 @@ Os seis primeiros cabeças de chave avançarão diretamente para as quartas de f
 ### 4.3 — Países por Fase
 
 - **Fase Preliminar:** 3 países;
-- **Quartas de Final:** 4 países;
-- **Semifinais:** 4 países;
-- **Terceiro Lugar:** 4 países;
+- **Quartas de Final:** 3 países;
+- **Semifinais:** 3 países;
+- **Terceiro Lugar:** 3 países;
 - **Final:** Full Game.
 
 ### 4.4 — Carro Obrigatório
