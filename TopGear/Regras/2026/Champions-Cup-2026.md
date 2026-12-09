@@ -14,21 +14,21 @@ O torneio valoriza os títulos conquistados, a importância dos campeonatos clas
 
 **1.1 — Fase Preliminar**
 
-A Champions Cup terá início em XX/XX/2026.
+A Champions Cup terá início em 09/12/2026.
 
-O prazo para realização das partidas preliminares será até às 23h59 do dia XX/XX/2026.
+O prazo para realização das partidas preliminares será até às 23h59 do dia 11/12/2026.
 
 **1.2 — Quartas de Final**
 
-O prazo para realização das quartas de final será até às 23h59 do dia XX/XX/2026.
+O prazo para realização das quartas de final será até às 23h59 do dia 15/12/2026.
 
 **1.3 — Semifinais**
 
-O prazo para realização das semifinais será até às 23h59 do dia XX/XX/2026.
+O prazo para realização das semifinais será até às 23h59 do dia 19/12/2026.
 
 **1.4 — Final e Terceiro Lugar**
 
-O prazo para realização da final e da disputa de terceiro lugar será até às 23h59 do dia XX/XX/2026.
+O prazo para realização da final e da disputa de terceiro lugar será até às 23h59 do dia 24/12/2026.
 
 **Observação:** Os prazos poderão ser ajustados ou prorrogados caso a administração julgue necessário, mediante comunicação oficial aos participantes.
 
@@ -115,9 +115,9 @@ Com base nos resultados homologados dos campeonatos classificatórios, a relaç�
 | 05º C | TGC 17 | Alexis Sánchez (ChitaMx) | 1º |
 | 06º C | Torneio de Inverno | Frank Piero (FrankGear) | 2º |
 | 07º C | La Liga Ouro — 2ª edição | Robson Meireles (Rob Jax) | 1º |
-| 08º C | SNESecidade | Rafael Lopes (Rafael Diablo) | 1º |
-| 09º C | Torneio de Primavera | **A DEFINIR** | A definir |
-| 10º C | American LeMans Series | Ronald Daniel (RonalDan) | 1º |
+| 08º C | SNESecidade | Rafael Lopes (Rafael Diablo) | 1º | ou Mister (Roberto Vasquez) |Melhor classificado no Mundial 2026|
+| 09º C | Torneio de Primavera | Ronald Daniel (RonalDan) | 1º | ou 
+| 10º C | American LeMans Series | Ronald Daniel (RonalDan) | 1º | ou Mister (Roberto Vasquez) |3º|
 
 **Observações:**
 
